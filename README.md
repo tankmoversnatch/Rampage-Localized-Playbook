@@ -28,4 +28,4 @@ Whether you are looking to force DirectX 12 for better frame pacing, switch to V
 Get the latest version of the generator and start optimizing your games today:
 
 👉 **[Download from Releases](../../releases)**
-                                            
+                                             
